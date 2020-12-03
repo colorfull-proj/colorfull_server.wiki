@@ -6,5 +6,7 @@
 ## User
 ### ✅ [signup](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPOST%5D-Signup)
 ### ✅ [signin](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPOST%5D-Signin)
+
+## Post
 ### ✅ [get posts](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-Posts)
 ### ✅ [get post](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-Post)
