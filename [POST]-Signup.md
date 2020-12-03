@@ -31,7 +31,7 @@
     "success": true,
     "message": "회원가입 성공",
     "data": {
-        "userId": "6c9068f6-e94b-4fd6-bc75-aa724989d49d"
+        "uid": "6c9068f6-e94b-4fd6-bc75-aa724989d49d"
     }
 }
 ```
