@@ -1,6 +1,6 @@
 # colorfull_server wiki
 
-## baseURL
+## baseURI
 > ec2-13-124-127-8.ap-northeast-2.compute.amazonaws.com
 
 ## User
