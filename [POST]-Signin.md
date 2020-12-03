@@ -28,17 +28,17 @@
     "message": "로그인 성공",
     "data": {
         "user": {
-            "uid": "4ba0d497-3938-4bff-9ad1-efe0fadabb69",
-            "id": "test",
+            "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+            "id": "test1",
             "password": "test",
             "type": "writer",
             "name": "name",
             "gender": "M",
             "age": "20",
             "description": "desc",
-            "createdAt": "2020-12-03T11:30:35.326Z",
-            "updatedAt": "2020-12-03T11:30:35.326Z",
-            "lastLoginedAt": "2020-12-03T11:30:35.326Z"
+            "createdAt": 1607000728830,
+            "updatedAt": 1607000728830,
+            "lastLoginedAt": 1607000737773
         }
     }
 }
