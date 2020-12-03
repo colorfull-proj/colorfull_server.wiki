@@ -3,12 +3,12 @@
 
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | POST   | /users/signin | 로그인  |
+> | POST   | /api/users/signin | 로그인  |
 
 
 ### 요청 예시
 ```
-{baseURL}/users/signin
+{baseURL}/api/users/signin
 ```
 
 ### 요청 바디
