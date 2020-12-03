@@ -8,7 +8,7 @@
 
 ### 요청 예시
 ```
-{baseURL}/auth/signin
+{baseURL}/auth/signup
 ```
 
 ### 요청 바디
