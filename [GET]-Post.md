@@ -29,23 +29,31 @@
         "post": {
             "pid": "1",
             "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
-            "title": "11",
-            "content": "11",
+            "title": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+            "content": "test title",
             "createdAt": 0,
-            "updatedAt": 0,
-            "user": {
-                "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
-                "id": "test1",
-                "password": "test",
-                "type": "writer",
-                "name": "name",
-                "gender": "M",
-                "age": "20",
-                "description": "desc",
-                "createdAt": 1607000728830,
-                "updatedAt": 1607000728830,
-                "lastLoginedAt": 1607000834186
-            }
+            "updatedAt": 1607018566383,
+            "empathys": [
+                {
+                    "peid": "a2091cb8-e8bd-4dec-8312-54eb8264adca",
+                    "pid": "1",
+                    "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+                    "createdAt": 1607018044303,
+                    "user": {
+                        "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+                        "id": "test1",
+                        "password": "test",
+                        "type": "writer",
+                        "name": "name",
+                        "gender": "M",
+                        "age": "20",
+                        "description": "desc",
+                        "createdAt": 1607000728830,
+                        "updatedAt": 1607000728830,
+                        "lastLoginedAt": 1607000834186
+                    }
+                }
+            ]
         }
     }
 }
