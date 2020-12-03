@@ -27,14 +27,12 @@
     "message": "게시글 조회 성공",
     "data": {
         "post": {
-            "0": {
-                "pid": "1",
-                "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
-                "title": "11",
-                "content": "11",
-                "createdAt": 0,
-                "updatedAt": 0
-            },
+            "pid": "1",
+            "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+            "title": "11",
+            "content": "11",
+            "createdAt": 0,
+            "updatedAt": 0,
             "user": {
                 "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
                 "id": "test1",
