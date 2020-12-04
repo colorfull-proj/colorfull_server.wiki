@@ -3,12 +3,12 @@
 
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | DELETE   | /api/posts/:id | 게시글 삭제  |
+> | DELETE   | /api/posts/:pid | 게시글 삭제 (pid: post id)  |
 
 
 ### 요청 예시
 ```
-{baseURL}/api/posts/:id
+{baseURL}/api/posts/:pid
 ```
 
 ### 요청 바디
