@@ -34,3 +34,5 @@
 <br/>
 
 ## ReComment
+### ✅ [get recomment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-ReComment)
+### ✅ [get recomment by cid]()
