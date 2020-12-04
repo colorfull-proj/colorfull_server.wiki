@@ -26,7 +26,7 @@
     "success": true,
     "message": "게시글 공감 성공",
     "data": {
-        "peid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+        "peid": "317cc88f-1b99-4dcd-ad5f-ab9f832f0561"
     }
 }
 ```
