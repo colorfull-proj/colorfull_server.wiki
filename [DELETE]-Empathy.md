@@ -3,12 +3,12 @@
 
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | DELETE   | /api/posts/empathy/:id | 게시글 공감 취소  |
+> | DELETE   | /api/posts/:pid/empathy/:uid | 게시글 공감 취소 (pid: post id / uid: user id)  |
 
 
 ### 요청 예시
 ```
-{baseURL}/api/posts/empathy/:id
+{baseURL}/api/posts/:pid/empathy/:uid
 ```
 
 ### 요청 바디
