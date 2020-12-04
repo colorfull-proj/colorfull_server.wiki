@@ -29,3 +29,4 @@
 ### ✅ [get comments by pid](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-Comments-By-Pid)
 ### ✅ [upload comment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPOST%5D-Comment)
 ### ✅ [update comment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPUT%5D-Comment)
+### ✅ [delete comment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BDELETE%5D-Comment)
