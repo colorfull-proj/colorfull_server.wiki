@@ -17,6 +17,7 @@
 | -------- | -------- | ------ | ---- |
 | uid | User id | String |  |
 | content | 내용 | String |  |
+| pictureURL | 사진 url | String | File로 변경 예정 |
 
 
 
