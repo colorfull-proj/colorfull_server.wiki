@@ -3,12 +3,12 @@
 
 > | 메소드 | 경로         | 짧은 설명 |
 > | ------ | ------------ | --------- |
-> | POST   | /api/posts/empathy/:id | 게시글 공감  |
+> | POST   | /api/posts/empathy/:pid | 게시글 공감 (pid: post id)  |
 
 
 ### 요청 예시
 ```
-{baseURL}/api/posts/empathy/:id
+{baseURL}/api/posts/empathy/:pid
 ```
 
 ### 요청 바디
