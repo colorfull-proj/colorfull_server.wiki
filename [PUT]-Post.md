@@ -8,7 +8,7 @@
 
 ### 요청 예시
 ```
-{baseURL}/api/posts/:id
+{baseURL}/api/posts/:pid
 ```
 
 ### 요청 바디
