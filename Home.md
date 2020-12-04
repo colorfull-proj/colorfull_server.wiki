@@ -18,13 +18,13 @@
 
 <br/>
 
-## Post Empathy
+## Empathy
 ### ✅ [post empathy](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPOST%5D-Empathy)
 ### ✅ [delete empathy](https://github.com/colorfull-proj/colorfull_server/wiki/%5BDELETE%5D-Empathy)
 
 <br/>
 
-## Post Comment
+## Comment
 ### ✅ [get comment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-Comment)
 ### ✅ [get comments by pid](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-Comments-By-Pid)
 ### ✅ [upload comment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPOST%5D-Comment)
