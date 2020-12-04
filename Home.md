@@ -37,3 +37,4 @@
 ### ✅ [get recomment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-ReComment)
 ### ✅ [get recomment by cid](https://github.com/colorfull-proj/colorfull_server/wiki/%5BGET%5D-ReComments-By-cid)
 ### ✅ [upload recomment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPOST%5D-ReComment)
+### ✅ [update recomment](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPUT%5D-ReComment)
