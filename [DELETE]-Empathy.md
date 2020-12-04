@@ -25,8 +25,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "게시글 공감 취소 성공.",
-    "data": {}
+    "message": "게시글 공감 취소 성공."
 }
 ```
 
