@@ -25,10 +25,8 @@
 {
     "status": 200,
     "success": true,
-    "message": "게시글 공감 취소 성공",
-    "data": {
-        "peid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
-    }
+    "message": "게시글 공감 취소 성공.",
+    "data": {}
 }
 ```
 
