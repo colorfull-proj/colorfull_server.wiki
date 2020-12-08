@@ -1,7 +1,7 @@
 # colorfull_server wiki
 
 ## baseURI
-> ec2-13-124-127-8.ap-northeast-2.compute.amazonaws.com
+> http://ec2-13-124-127-8.ap-northeast-2.compute.amazonaws.com:3000
 
 ## User
 ### ✅ [signup](https://github.com/colorfull-proj/colorfull_server/wiki/%5BPOST%5D-Signup)
