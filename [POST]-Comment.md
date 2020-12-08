@@ -12,7 +12,7 @@
 ```
 
 ### 요청 바디
-// pictureURL이 File 로 바뀔 예정 (모든 pictureURL 이 File 로 변경!)
+// pictureURL이 File 로 바뀔 예정!
 | key      | 설명     | 타입   | 비고 |
 | -------- | -------- | ------ | ---- |
 |   uid   |  userId  |  String  |     |
