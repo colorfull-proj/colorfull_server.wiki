@@ -20,6 +20,7 @@
 
 #### 성공
 * header statusCode : 200
+// response 데이터에 Comment, ReComment 들어갈 예정
 ```json
 {
     "status": 200,
