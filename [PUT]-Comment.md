@@ -16,8 +16,8 @@
 | key      | 설명     | 타입   | 비고 |
 | -------- | -------- | ------ | ---- |
 | uid | User id | String |  |
-| content | 내용 | String |  |
-| picture | 사진 url | String | File로 변경 예정 |
+| content | 내용 | String | nullable |
+| picture | 사진 | File | nullable |
 
 
 
