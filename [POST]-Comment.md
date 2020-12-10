@@ -12,12 +12,12 @@
 ```
 
 ### 요청 바디
-// pictureURL이 File 로 바뀔 예정!
+// picture이 File 로 바뀔 예정!
 | key      | 설명     | 타입   | 비고 |
 | -------- | -------- | ------ | ---- |
 |   uid   |  userId  |  String  |     |
 |   content   |  내용  |  String  |     |
-|   pictureURL   |  사진 url  |  String  |  File로 변경 예정   |
+|   picture   |  사진 url  |  String  |  File로 변경 예정   |
 
 
 #### 성공
