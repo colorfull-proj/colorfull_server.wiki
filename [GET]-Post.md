@@ -20,7 +20,6 @@
 
 #### 성공
 * header statusCode : 200
-// response 데이터에 Comment, ReComment 들어갈 예정
 ```json
 {
     "status": 200,
@@ -36,10 +35,10 @@
             "updatedAt": 1607018566383,
             "empathys": [
                 {
-                    "peid": "a2091cb8-e8bd-4dec-8312-54eb8264adca",
+                    "peid": "99203b92-23ce-4b41-90d5-cf929d68cdee",
                     "pid": "1",
                     "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
-                    "createdAt": 1607018044303,
+                    "createdAt": 1607584177577,
                     "user": {
                         "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
                         "id": "test1",
@@ -53,6 +52,57 @@
                         "updatedAt": 1607000728830,
                         "lastLoginedAt": 1607000834186
                     }
+                }
+            ],
+            "comments": [
+                {
+                    "cid": "382df70c-0b02-484c-8666-30d6b1c930b2",
+                    "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+                    "pid": "1",
+                    "content": "comment",
+                    "pictureURL": "nul",
+                    "createdAt": 1607097727284,
+                    "updatedAt": 1607097727284,
+                    "reComments": []
+                },
+                {
+                    "cid": "8169a798-8c4f-418b-9202-714e230931aa",
+                    "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+                    "pid": "1",
+                    "content": "comment",
+                    "pictureURL": "nul",
+                    "createdAt": 1607085121930,
+                    "updatedAt": 1607085121930,
+                    "reComments": [
+                        {
+                            "rcid": "29317086-22c4-42c8-8a38-e0806eaa7598",
+                            "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+                            "cid": "8169a798-8c4f-418b-9202-714e230931aa",
+                            "content": "recomment update",
+                            "createdAt": 1607101400854,
+                            "updatedAt": 1607101674858
+                        }
+                    ]
+                },
+                {
+                    "cid": "8f43cd6b-d4d9-4de9-8c7b-a5cef769f84f",
+                    "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+                    "pid": "1",
+                    "content": "comment",
+                    "pictureURL": "nullable",
+                    "createdAt": 1607083791478,
+                    "updatedAt": 1607083791478,
+                    "reComments": []
+                },
+                {
+                    "cid": "a33a64ee-50c2-4381-9066-873e3b62005b",
+                    "uid": "b93911b5-b2d2-4dab-8d7e-6913002df624",
+                    "pid": "1",
+                    "content": "comment",
+                    "pictureURL": "nullable",
+                    "createdAt": 1607084787120,
+                    "updatedAt": 1607084787120,
+                    "reComments": []
                 }
             ]
         }
